@@ -74,7 +74,7 @@ jobs:
 
   pages:
     needs: build
-    uses: DevSecNinja/.github/.github/workflows/pages.yml@41e3b01e616e58f1893d4a974c0565bb1006c42c # v4.12.1
+    uses: DevSecNinja/.github/.github/workflows/pages.yml@be4ad185104ac024876f6a1db398786a5511d435 # v6.1.0
     permissions:
       contents: read
       deployments: write # Records Cloudflare production and preview deployments.
