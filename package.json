@@ -59,7 +59,13 @@
     "node": "26.15.0",
     "npm": "12.2.3"
   },
+  "//": [
+    "overrides.workbox-build.glob: workbox-build 7.4.1 (latest) still depends on glob ^11, which pulls in vulnerable glob and minimatch 10 (GHSA-ph72-6qx5-m2gq, GHSA-3g3m-2fjr-6pw4, GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4). Remove this override once workbox-build depends on glob >=15.0.5."
+  ],
   "overrides": {
-    "playwright-core": "$@playwright/test"
+    "playwright-core": "$@playwright/test",
+    "workbox-build": {
+      "glob": "15.0.20"
+    }
   }
 }
