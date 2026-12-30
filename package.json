@@ -44,7 +44,7 @@
     "@vitejs/plugin-react": "6.4.0",
     "@vitest/coverage-v8": "5.1.2",
     "@vvo/tzdb": "6.212.0",
-    "cldr-localenames-full": "48.2.0",
+    "cldr-localenames-full": "49.0.0",
     "fast-check": "4.11.1",
     "fflate": "0.8.4",
     "i18n-iso-countries": "7.14.0",
