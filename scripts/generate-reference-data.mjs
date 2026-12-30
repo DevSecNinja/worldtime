@@ -4,6 +4,7 @@ import { dirname, resolve } from 'node:path';
 
 import { rawTimeZones } from '@vvo/tzdb';
 import enLocaleNames from 'cldr-localenames-full/main/en/territories.json' with { type: 'json' };
+import cldrPackage from 'cldr-localenames-full/package.json' with { type: 'json' };
 import nlLocaleNames from 'cldr-localenames-full/main/nl/territories.json' with { type: 'json' };
 import { strFromU8, unzipSync } from 'fflate';
 import countries from 'i18n-iso-countries';
@@ -320,7 +321,7 @@ const provenance = {
     'Parsed canonical zones, countries, and authoritative Link aliases from IANA tzdb 2026c.',
     'Enriched search metadata from @vvo/tzdb without using its aliases or offset values.',
     `Compiled ${moment.tz.dataVersion} offset transitions surrounding the supported 1970-2100 wall-time range.`,
-    'Localized ISO country codes from pinned CLDR 48.2 English and Dutch territory data.',
+    `Localized ISO country codes from pinned CLDR ${cldrPackage.version} English and Dutch territory data.`,
     'Normalized GeoNames cities500 records into two-character ASCII shards with a native-name prefix index.',
   ],
   counts: {

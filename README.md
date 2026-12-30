@@ -82,7 +82,7 @@ event fragment.
 | ------------------------------ | ----------------------------------------------------------- |
 | Zone identifiers and countries | IANA Time Zone Database 2026c                               |
 | Offset transitions             | IANA tzdb 2026c through moment-timezone 0.6.3 at build time |
-| Locale authority               | Unicode CLDR 48.2 pinned JSON                               |
+| Locale authority               | Unicode CLDR pinned JSON (`cldr-localenames-full`)          |
 | Country identifiers            | ISO 3166 through i18n-iso-countries 7.14.0                  |
 | City search                    | GeoNames cities500 snapshot from 2026-09-07                 |
 | Search enrichment              | @vvo/tzdb 6.198.0                                           |
