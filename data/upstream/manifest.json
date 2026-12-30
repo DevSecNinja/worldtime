@@ -58,21 +58,21 @@
     },
     {
       "name": "tzdb browser metadata adapter",
-      "version": "@vvo/tzdb 6.198.0",
+      "version": "@vvo/tzdb 6.212.0",
       "url": "https://github.com/vvo/tzdb",
       "license": "MIT",
       "usage": "City and alternative-name search enrichment"
     },
     {
       "name": "IANA transition compiler",
-      "version": "moment-timezone 0.6.3 / tzdb 2026c",
+      "version": "moment-timezone 0.6.6 / tzdb 2026f",
       "url": "https://momentjs.com/timezone/",
       "license": "MIT",
       "usage": "Build-time generation of deterministic 1970-2100 offset transitions"
     },
     {
       "name": "Coordinate time-zone candidate data",
-      "version": "@photostructure/tz-lookup 11.6.1",
+      "version": "@photostructure/tz-lookup 11.8.0",
       "url": "https://github.com/photostructure/tz-lookup",
       "license": "CC0-1.0",
       "usage": "Lazy, local-only coordinate-to-zone candidate lookup"
