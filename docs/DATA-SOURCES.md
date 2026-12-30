@@ -9,7 +9,7 @@ and do not disclose user queries to a search service.
 | ------------------ | --------------------------------------------------------- |
 | IANA tzdb 2026c    | All 418 geographic entries from `zone.tab`, plus UTC      |
 | ISO 3166           | All 249 officially assigned alpha-2 territories           |
-| Unicode CLDR 48.2  | Pinned English and Dutch territory names                  |
+| Unicode CLDR       | Pinned English and Dutch territory names                  |
 | GeoNames cities500 | 235,694 cities over 500 residents or administrative seats |
 
 The GeoNames definition is intentionally explicit: this is comprehensive city coverage, not a claim

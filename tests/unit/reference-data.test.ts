@@ -65,6 +65,24 @@ describe('generated reference data', () => {
     expect(referenceData.releaseTag).toMatch(/^data-\d{4}-\d{2}-\d{2}/);
   });
 
+  it('records the installed CLDR package version in the upstream manifest', async () => {
+    const manifest = JSON.parse(
+      await readFile(resolve(process.cwd(), 'data/upstream/manifest.json'), 'utf8'),
+    ) as { sources: { name: string; version?: string; usage?: string }[] };
+    const cldrPackage = JSON.parse(
+      await readFile(
+        resolve(process.cwd(), 'node_modules/cldr-localenames-full/package.json'),
+        'utf8',
+      ),
+    ) as { version: string };
+    const cldr = manifest.sources.find(({ name }) =>
+      name === 'Unicode Common Locale Data Repository'
+    );
+    const [major, minor] = cldrPackage.version.split('.');
+    expect(cldr?.version).toBe(`${major}.${minor}`);
+    expect(cldr?.usage).toContain(`cldr-localenames-full ${cldrPackage.version}`);
+  });
+
   it('maps every GeoNames city to a known country and time zone', async () => {
     const cityDirectory = resolve(process.cwd(), 'public/data/generated/cities');
     const files = await readdir(cityDirectory);
