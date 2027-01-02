@@ -24,10 +24,10 @@
     },
     {
       "name": "Unicode Common Locale Data Repository",
-      "version": "49.0",
+      "version": "49.1",
       "url": "https://cldr.unicode.org/index/downloads",
       "license": "Unicode-3.0",
-      "usage": "Pinned English and Dutch country labels from cldr-localenames-full 49.0.0"
+      "usage": "Pinned English and Dutch country labels from cldr-localenames-full 49.1.0"
     },
     {
       "name": "GeoNames Gazetteer",
